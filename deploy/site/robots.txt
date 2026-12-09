@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /install.php
+Disallow: /index.php/action/
+
+Sitemap: https://cozyweb.cloud/sitemap.xml

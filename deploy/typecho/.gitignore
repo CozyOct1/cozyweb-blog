@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE / 编辑器
+.idea/
+.vscode/
+.zcode/
+*.swp
+*.swo
+*~
+
+# 日志与临时文件
+*.log
+/tmp/
+
+# 工具运行时产物（playwright 调试等）
+.playwright-cli/
+output/
+
+# 设计文档（本地开发协作笔记，不进仓库）
+docs/
+
+# Typecho 运行时（主题目录通常用不到，按需保留）
+uploads/
+cache/
+
+# Obtain the corresponding Typecho distribution before building.
+typecho/

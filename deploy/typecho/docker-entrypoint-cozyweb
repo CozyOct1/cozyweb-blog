@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+
+if [ ! -f /var/www/html/index.php ]; then
+    cp -a /opt/typecho/. /var/www/html/
+fi
+
+chown -R www-data:www-data /var/www/html
+exec docker-php-entrypoint "$@"
+
